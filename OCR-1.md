@@ -1,3 +1,5 @@
+# From: https://github.com/hs105/Deep-Learning-for-OCR/blob/master/README.md
+
 # Deep Learning for OCR
 This is a reading list for deep learning for OCR. I became interested in this topic when I was developing a mobile app for receipt and shopping management. See [my homepage](https://hengshuaiyao.github.io/) for more this app. 
 

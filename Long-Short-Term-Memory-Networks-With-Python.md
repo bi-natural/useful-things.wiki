@@ -1,3 +1,4 @@
+https://machinelearningmastery.com/multivariate-time-series-forecasting-lstms-keras/
 
 https://machinelearningmastery.com/lstms-with-python/
 
